@@ -135,3 +135,5 @@ Based in    Puducherry, India
 <a href="mailto:jaganeditz@gmail.com"><img src="https://img.shields.io/badge/Let's%20build%20something-E8B14F?style=for-the-badge&logo=minutemailer&logoColor=0D1117" alt="contact" /></a>
 
 </div>
+
+<!-- profile -->
