@@ -114,9 +114,6 @@ Based in    Puducherry, India
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=jaganedits&show_icons=true&count_private=true&hide_border=true&hide_title=false&bg_color=0D1117&title_color=E8B14F&icon_color=E8B14F&text_color=C9D1D9" alt="stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jaganedits&layout=compact&hide_border=true&langs_count=8&bg_color=0D1117&title_color=E8B14F&text_color=C9D1D9" alt="top languages" />
-
 <img width="98%" src="https://github-readme-streak-stats.herokuapp.com/?user=jaganedits&hide_border=true&background=0D1117&stroke=30363D&ring=E8B14F&fire=E8B14F&currStreakNum=C9D1D9&currStreakLabel=E8B14F&sideNums=C9D1D9&sideLabels=C9D1D9&dates=8B949E&excludeDaysLabel=8B949E" alt="streak" />
 
 <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=jaganedits&hide_border=true&bg_color=0D1117&color=E8B14F&line=E8B14F&point=C9D1D9&area=true&area_color=E8B14F&title_color=E8B14F" alt="activity graph" />
